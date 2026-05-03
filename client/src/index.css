@@ -1,0 +1,130 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🌤 CUSTOM WEATHER ANIMATIONS */
+
+/* Rain */
+.rain {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.rain::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: repeating-linear-gradient(
+    transparent,
+    transparent 5px,
+    rgba(255,255,255,0.3) 6px
+  );
+  animation: rain 0.4s linear infinite;
+}
+
+@keyframes rain {
+  from { transform: translateY(-10px); }
+  to { transform: translateY(10px); }
+}
+
+/* Lightning */
+.lightning {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(255,255,255,0.1);
+  animation: flash 1.5s infinite;
+}
+
+@keyframes flash {
+  0%,100% { opacity: 0; }
+  50% { opacity: 1; }
+}
+
+/* Sun Glow */
+.sun {
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  background: radial-gradient(circle, yellow, orange);
+  border-radius: 50%;
+  top: -30px;
+  right: -30px;
+  opacity: 0.6;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%,100% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+}
+
+/* ☀ SUN */
+.sun-icon {
+  position: absolute;
+  width: 80px;
+  height: 80px;
+  background: radial-gradient(circle, yellow, orange);
+  border-radius: 50%;
+  top: -20px;
+  right: -20px;
+  animation: pulse 2s infinite;
+  opacity: 0.6;
+}
+
+/* ☁ CLOUD */
+.cloud-icon {
+  position: absolute;
+  width: 100px;
+  height: 50px;
+  background: white;
+  border-radius: 50px;
+  top: -10px;
+  right: 20px;
+  opacity: 0.5;
+  animation: float 4s ease-in-out infinite;
+}
+
+/* 🌧 RAIN */
+.rain-icon::before {
+  content: "💧 💧 💧";
+  position: absolute;
+  top: -20px;
+  right: 10px;
+  font-size: 20px;
+  animation: rain 1s linear infinite;
+}
+
+/* ❄ SNOW */
+.snow-icon::before {
+  content: "❄ ❄ ❄";
+  position: absolute;
+  top: -20px;
+  right: 10px;
+  font-size: 20px;
+  animation: snow 2s linear infinite;
+}
+
+/* animations */
+@keyframes pulse {
+  0%,100% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+}
+
+@keyframes float {
+  0%,100% { transform: translateX(0); }
+  50% { transform: translateX(-10px); }
+}
+
+@keyframes rain {
+  from { transform: translateY(-5px); }
+  to { transform: translateY(10px); }
+}
+
+@keyframes snow {
+  from { transform: translateY(-5px); }
+  to { transform: translateY(5px); }
+}
