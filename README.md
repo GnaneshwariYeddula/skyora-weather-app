@@ -58,7 +58,7 @@ Weather app/
 ### Clone Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/skyora-weather-app.git
+git clone https://github.com/GnaneshwariYeddula/skyora-weather-app.git
 ```
 
 ### Frontend Setup
@@ -89,15 +89,10 @@ API_KEY=your_openweathermap_api_key
 
 ---
 
-## 📸 Screenshots
-
-Add your screenshots here later.
-
----
 
 ## 👨‍💻 Developed By
 
-Gnani
+Gnaneshwari
 
 ---
 
